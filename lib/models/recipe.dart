@@ -59,4 +59,58 @@ final List<Recipe> dummyRecipes = [
     steps: ['تبّل السمك', 'اشويه حتى النضج'],
     duration: 35,
   ),
+
+
+
+  
+  const Recipe(
+    id: 'r5',
+    title: 'فطائر سبانخ وجبن',
+    category: 'Main Dish',
+    imageUrl: 'https://images.unsplash.com/photo-1604908177522-2e1fddcc6e23',
+    ingredients: ['سبانخ', 'جبن', 'طحين', 'زيت زيتون'],
+    steps: ['اخلط السبانخ مع الجبن', 'حشي العجينة', 'اخبز في الفرن'],
+    duration: 40,
+  ),
+  const Recipe(
+    id: 'r6',
+    title: 'ساندويتش الدجاج المشوي',
+    category: 'Main Dish',
+    imageUrl: 'https://images.unsplash.com/photo-1600891964599-f61ba0e24092',
+    ingredients: ['خبز', 'دجاج مشوي', 'خس', 'طماطم', 'مايونيز'],
+    steps: ['اشوي الدجاج', 'جهّز الخبز', 'ضع المكونات في الخبز'],
+    duration: 25,
+  ),
+  const Recipe(
+    id: 'r7',
+    title: 'حساء الفطر بالكريمة',
+    category: 'Soup',
+    imageUrl: 'https://images.unsplash.com/photo-1586201375761-83865001e9c0',
+    ingredients: ['فطر', 'كريمة', 'بصل', 'مرق دجاج'],
+    steps: ['اقلي البصل', 'أضيف الفطر', 'أضف المرق والكريمة', 'اطهي حتى يغلي'],
+    duration: 30,
+  ),
+  const Recipe(
+    id: 'r8',
+    title: 'تشيز كيك الفراولة',
+    category: 'Dessert',
+    imageUrl: 'https://images.unsplash.com/photo-1551024601-bec78aea704b',
+    ingredients: ['جبن كريمي', 'سكر', 'بسكويت', 'فراولة'],
+    steps: [
+      'اعجني البسكويت',
+      'ضع خليط الجبن',
+      'زين بالفراولة',
+      'برد في الثلاجة',
+    ],
+    duration: 90,
+  ),
+  const Recipe(
+    id: 'r9',
+    title: 'سلطة الفواكه المشكلة',
+    category: 'Salad',
+    imageUrl: 'https://images.unsplash.com/photo-1570197781253-7e599f0342a4',
+    ingredients: ['تفاح', 'موز', 'برتقال', 'عنب', 'عسل'],
+    steps: ['قطع الفواكه', 'اخلطها مع العسل', 'قدّمها'],
+    duration: 10,
+  ),
 ];
